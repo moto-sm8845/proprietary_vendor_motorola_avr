@@ -1,0 +1,50 @@
+{
+  "config":
+  {
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD", "HDK"],
+    "platform_family": ["167"]
+  },
+  "ois_manager":{
+    "owner": "ois_manager",
+    ".params":{
+      "owner": "ois_manager",
+      "i2c_bus_instance":{ "type": "int", "ver": "0",
+        "data": "0x06"
+      },
+      "spi_bus_instance":{ "type": "int", "ver": "0",
+        "data": "0x05"
+      },
+      "enable_pwr_gpio_1":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "enable_pwr_gpio_2":{ "type": "int", "ver": "0",
+        "data": "-1"
+      },
+      "gyro_i2c_addr":{ "type": "int", "ver": "0",
+        "data": "104"
+      },
+      "factory_accuracy":{ "type": "int", "ver": "0",
+        "data": "5"
+      },
+      "factory_radius":{ "type": "int", "ver": "0",
+        "data": "125"
+      },
+      "factory_step":{ "type": "int", "ver": "0",
+        "data": "3"
+      },
+      "factory_w0":{ "type": "int", "ver": "0",
+        "data": "50"
+      },
+      "factory_w1":{ "type": "int", "ver": "0",
+        "data": "15"
+      },
+      "factory_w2":{ "type": "int", "ver": "0",
+        "data": "15"
+      },
+      "has_gyro_offset":{ "type": "int", "ver": "0",
+        "data": "1",
+        "comments": "gyro offset data from (1: adsp,  0: ap)"
+      }
+    }
+  }
+}
