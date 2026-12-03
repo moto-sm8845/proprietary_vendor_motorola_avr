@@ -1,0 +1,6 @@
+on property:ro.vendor.hw.nfc=nq
+   setprop persist.vendor.nfc.config_file_name libnfc-nxp-SN220E.conf
+
+on property:ro.vendor.hw.nfc=ese_nq
+   setprop persist.vendor.nfc.config_file_name libnfc-nxp-SN220T.conf
+
