@@ -9682,6 +9682,11 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.camera.postproc@1.0-service-impl",
     owner: "motorola",
+    // The blob links both android.hardware.graphics.allocator-V1-ndk and
+    // -V2-ndk, but libcamxcoreutils already pulls V2 into this module's graph
+    // and soong refuses two versions of one aidl_interface, so V1 cannot be
+    // declared; without it the prebuilt ELF dependency check cannot pass.
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -9719,7 +9724,6 @@ cc_prebuilt_library_shared {
                 "libsync",
                 "libvndksupport",
                 "android.hardware.graphics.allocator-V2-ndk",
-                "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
                 "libbinder_ndk",
                 "libdisplayconfig.qti",
