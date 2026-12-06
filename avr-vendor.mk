@@ -3491,7 +3491,6 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.common-V4-ndk_vendor \
     android.hardware.biometrics.face-V4-ndk_vendor \
     android.hardware.keymaster-V4-ndk_vendor \
-    android.hardware.nfc-V2-ndk \
     com.qti.sensor.mot_gc32e1 \
     com.qti.sensor.mot_imx917 \
     com.qti.sensor.mot_ov08f \
