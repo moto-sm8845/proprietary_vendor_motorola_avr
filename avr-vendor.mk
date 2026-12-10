@@ -3488,9 +3488,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libnfc_vendor_extn-nxp \
-    android.hardware.biometrics.common-V4-ndk_vendor \
-    android.hardware.biometrics.face-V4-ndk_vendor \
-    android.hardware.keymaster-V4-ndk_vendor \
     com.qti.sensor.mot_gc32e1 \
     com.qti.sensor.mot_imx917 \
     com.qti.sensor.mot_ov08f \
