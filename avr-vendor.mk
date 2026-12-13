@@ -3741,7 +3741,6 @@ PRODUCT_PACKAGES += \
     libvidhance \
     nfc_nci_nxp_snxxx_v2 \
     panel_als_comp_filter_avr \
-    vendor.nxp.nxpnfc_aidl-V1-ndk \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
