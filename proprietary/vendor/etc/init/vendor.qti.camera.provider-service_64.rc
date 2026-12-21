@@ -13,7 +13,7 @@ service vendor.camera-provider /vendor/bin/hw/vendor.qti.camera.provider-service
     ioprio rt 4
     capabilities SYS_NICE BLOCK_SUSPEND
     task_profiles CameraServiceCapacity HighPerformance ProcessCapacityHigh
-    writepid /dev/cpuset/camera-daemon/tasks
+
 
 on boot
     chown cameraserver camera /sys/module/camera/parameters/cam_event_inject
