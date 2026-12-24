@@ -3398,6 +3398,9 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/libnfc-nxp-SN220E.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp-SN220E.conf \
     vendor/motorola/avr/proprietary/vendor/etc/libnfc-nxp-SN220T.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp-SN220T.conf \
     vendor/motorola/avr/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
+    vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
+    vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_tf_avr_small_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_avr_small_dc0.config \
+    vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_tf_avr_small_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_avr_small_dc1.config \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/glsx.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/glsx.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/icm4x6xx_0.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
@@ -3452,6 +3455,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/sns_tilt_to_wake.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_tilt_to_wake.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/sns_transport_ppe.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_transport_ppe.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/stk6a2x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/stk6a2x_0.json \
+    vendor/motorola/avr/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
+    vendor/motorola/avr/proprietary/vendor/etc/te/dsp:$(TARGET_COPY_OUT_VENDOR)/etc/te/dsp \
+    vendor/motorola/avr/proprietary/vendor/etc/te/mdm:$(TARGET_COPY_OUT_VENDOR)/etc/te/mdm \
+    vendor/motorola/avr/proprietary/vendor/etc/te/vsensors:$(TARGET_COPY_OUT_VENDOR)/etc/te/vsensors \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr-aifastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr-aifastc.conf \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr-camera.conf \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr-fastc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr-fastc.conf \
@@ -3463,6 +3470,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr-perf.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr-perf.conf \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr-wl.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr-wl.conf \
     vendor/motorola/avr/proprietary/vendor/etc/thermal-engine-avr.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine-avr.conf \
+    vendor/motorola/avr/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/motorola/avr/proprietary/vendor/etc/thp/goodix_config.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_config.cfg \
     vendor/motorola/avr/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
     vendor/motorola/avr/proprietary/vendor/etc/thp/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thp/odm_tsc_cfg.ini \
