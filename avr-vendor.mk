@@ -3368,6 +3368,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/product/etc/permissions/privapp-permissions-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.camera5.xml \
     vendor/motorola/avr/proprietary/product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera5.xml \
     vendor/motorola/avr/proprietary/product/etc/sysconfig/initial-package-stopped-states-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/initial-package-stopped-states-com.motorola.camera5.xml \
+    vendor/motorola/avr/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_config.cfg:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_config.cfg \
+    vendor/motorola/avr/proprietary/recovery/root/data/vendor/touchscreen/fw/goodix_firmware.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/goodix_firmware.bin \
+    vendor/motorola/avr/proprietary/recovery/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/odm_tsc_cfg.ini \
+    vendor/motorola/avr/proprietary/recovery/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin:$(TARGET_COPY_OUT_RECOVERY)/root/data/vendor/touchscreen/fw/thp_cfg_9916.bin \
     vendor/motorola/avr/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml \
     vendor/motorola/avr/proprietary/system/etc/permissions/moto-core_services.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-core_services.xml \
     vendor/motorola/avr/proprietary/system/etc/permissions/moto-settings.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/moto-settings.xml \
@@ -3387,10 +3391,12 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/display/qdcm_calib_data_mipi_mot_video_dummy_qhd.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_mipi_mot_video_dummy_qhd.json \
     vendor/motorola/avr/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
     vendor/motorola/avr/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.face.rc \
+    vendor/motorola/avr/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint-service-jv2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint-service-jv2.rc \
     vendor/motorola/avr/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
+    vendor/motorola/avr/proprietary/vendor/etc/init/fingerprint-goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-goodix.rc \
     vendor/motorola/avr/proprietary/vendor/etc/init/init.avr.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.avr.nfc.rc \
     vendor/motorola/avr/proprietary/vendor/etc/init/init.nxpvnd.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nxpvnd.nfc.rc \
-    vendor/motorola/avr/proprietary/vendor/etc/init/nfc2-service-nxp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc2-service-nxp.rc \
+    vendor/motorola/avr/proprietary/vendor/etc/init/nfc2-service-nxp-moto.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc2-service-nxp-moto.rc \
     vendor/motorola/avr/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/motorola/avr/proprietary/vendor/etc/libnfc-nci-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-nxp.conf \
     vendor/motorola/avr/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
@@ -3608,6 +3614,7 @@ PRODUCT_PACKAGES += \
     camx.device-impl \
     camx.provider-impl \
     com.motorola.hardware.camera.postprocess-V1-ndk \
+    com.motorola.hardware.display.panel-V1-ndk \
     com.motorola.hardware.display.panel-V2-ndk \
     com.motorola.hardware.display.panel@1.0 \
     com.qti.camx.chiiqutils \
@@ -3651,12 +3658,14 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.nonlinearmapper \
     com.qualcomm.mcx.policy.mfl \
     com.qualcomm.qti.mcx.usecase.extension \
+    anc.hal \
     camera.qcom.core \
     camera.qcom.sm8850 \
     camera.qcom \
     com.qti.chi.offline \
     com.qti.chi.override \
     displaypanel.default \
+    fingerprint.goodix.default \
     libBSTNodeUtils \
     libFaceUnlock \
     libPlatformValidatorShared \
@@ -3706,6 +3715,15 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libgdix_afe \
+    libgdix_afe.recovery \
+    libgdix_tsa_avr \
+    libgdix_tsa_avr.recovery \
+    libgdix_tsc \
+    libgdix_tsc.recovery \
+    libgdix_tsd \
+    libgdix_tsd.recovery \
+    libgf_hal \
     libhdr10plus \
     libhdr_impl \
     libhme \
@@ -3750,7 +3768,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
-    vendor.qti.hardware.fingerprint@1.0 \
     MotoSignatureApp \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     MotCamera5 \
@@ -3767,8 +3784,13 @@ PRODUCT_PACKAGES += \
     vendor.qti.camera.provider.xml \
     capsense_reset \
     android.hardware.biometrics.face-service.face-isv \
+    android.hardware.biometrics.fingerprint-service-jv \
+    android.hardware.biometrics.fingerprint@2.1-goodixservice \
     android.hardware.nfc2-service.nxp \
     com.motorola.hardware.display.panel-service \
     vendor.qti.camera.provider-service_64 \
+    init.oem.fingerprint2 \
     mot_vsync_psd \
+    odm_tsc \
+    odm_tsc.recovery \
     motsettings
