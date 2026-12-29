@@ -3362,6 +3362,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/product/etc/CarrierSettings/s99999.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s99999.pb
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/avr/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/motorola/avr/proprietary/product/etc/permissions/com.motorola.camera5.avr.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.avr.xml \
     vendor/motorola/avr/proprietary/product/etc/permissions/com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.xml \
     vendor/motorola/avr/proprietary/product/etc/permissions/deviceowner-configuration-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/deviceowner-configuration-com.motorola.camera5.xml \
@@ -3383,6 +3384,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/audio/sku_alor/mixer_paths_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/mixer_paths_alor_qrd.xml \
     vendor/motorola/avr/proprietary/vendor/etc/audio/sku_alor/resourcemanager_alor_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/resourcemanager_alor_qrd.xml \
     vendor/motorola/avr/proprietary/vendor/etc/audio_policy_volumes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_volumes.xml \
+    vendor/motorola/avr/proprietary/vendor/etc/bstconfig/bstai_hdr:$(TARGET_COPY_OUT_VENDOR)/etc/bstconfig/bstai_hdr \
+    vendor/motorola/avr/proprietary/vendor/etc/bstconfig/hdrcfg.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/bstconfig/hdrcfg.cfg \
     vendor/motorola/avr/proprietary/vendor/etc/camera/arcsoft_calibration_u_dc.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_calibration_u_dc.bin \
     vendor/motorola/avr/proprietary/vendor/etc/camera/mot_engine_config.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/mot_engine_config.bin \
     vendor/motorola/avr/proprietary/vendor/etc/camera/vidhance.lic:$(TARGET_COPY_OUT_VENDOR)/etc/camera/vidhance.lic \
@@ -3484,7 +3487,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
     vendor/motorola/avr/proprietary/vendor/etc/thp/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thp/odm_tsc_cfg.ini \
     vendor/motorola/avr/proprietary/vendor/etc/thp/thp_cfg_9916.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/thp_cfg_9916.bin \
+    vendor/motorola/avr/proprietary/vendor/firmware/aw882xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_acf.bin \
+    vendor/motorola/avr/proprietary/vendor/firmware/aw963xx_reg_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw963xx_reg_0.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_u.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_u.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl115indices.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v1indices.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v2indices.bin \
@@ -3504,13 +3510,25 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/com.qti.tuned.mot_gc32e1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_gc32e1.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/com.qti.tuned.mot_imx917.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_imx917.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/com.qti.tuned.mot_ov08f.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.mot_ov08f.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigoffline.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigpreview.mot_gc32e1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_gc32e1.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigpreview.mot_imx917.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_imx917.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigpreview.mot_ov08f.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.mot_ov08f.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
-    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideo.mot_gc32e1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_gc32e1.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideo.mot_imx917.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_imx917.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideo.mot_ov08f.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.mot_ov08f.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
+    vendor/motorola/avr/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
 
 PRODUCT_PACKAGES += \
     libnfc_vendor_extn-nxp \
+    com.mot.eeprom.mot_gt24p128g_imx917_eeprom \
+    com.mot.eeprom.mot_gt24p64e_gc32e1_eeprom \
+    com.mot.eeprom.mot_gt24p64g_ov08f_eeprom \
     com.qti.sensor.mot_gc32e1 \
     com.qti.sensor.mot_imx917 \
     com.qti.sensor.mot_ov08f \
@@ -3645,6 +3663,7 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.memcpy \
     com.qti.feature2.metadataserializer \
     com.qti.feature2.mfsr \
+    com.qti.feature2.mfsr.titan \
     com.qti.feature2.ml \
     com.qti.feature2.mux \
     com.qti.feature2.qcfa \
@@ -3658,6 +3677,7 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.statsregeneration \
     com.qti.feature2.stub \
     com.qti.feature2.swmf \
+    com.qti.platformsettings.sm8850 \
     com.qti.qseeaon \
     com.qti.qseeutils \
     com.qti.settings.sm8850 \
@@ -3668,6 +3688,8 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.nonlinearmapper \
     com.qualcomm.mcx.policy.mfl \
+    com.qualcomm.mcx.policy.sfl \
+    com.qualcomm.qti.cslcustomhw \
     com.qualcomm.qti.mcx.usecase.extension \
     anc.hal \
     camera.qcom.core \
@@ -3682,8 +3704,11 @@ PRODUCT_PACKAGES += \
     libPlatformValidatorShared \
     libSNPE \
     libSnpeHtpPrepare \
+    libSnpeHtpV81CalculatorStub \
+    libSnpeHtpV81Stub \
     libaidenoiser \
     libaidenoiserv2 \
+    libaisr \
     libarcsoft_chi_utils \
     libarcsoft_portrait_distortion_correction \
     libarcsoft_qnnhtp \
@@ -3726,6 +3751,7 @@ PRODUCT_PACKAGES += \
     libchinodeevautils \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
+    libdscaalgo \
     libgdix_afe \
     libgdix_afe.recovery \
     libgdix_tsa_avr \
@@ -3748,21 +3774,26 @@ PRODUCT_PACKAGES += \
     libmctfengine_stub \
     libmfGhostDetection \
     libmfec \
+    libmlremosaicengine \
     libmmcamera_bestats \
     libmmcamera_cac \
     libmmcamera_lscv35 \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
+    libmmfp \
     libmot_afd \
     libmot_engine_settings \
     libmotoisdataqueue \
     libmpbase \
     libnfc_vendor_extn \
+    libofestriping \
     libois_channel_stub \
     libopencv \
     libopencv3a \
     libproj_sot \
+    libqfdadapter \
+    libqfdservice \
     libqll \
     libqllengine \
     libqsegnet \
