@@ -3489,6 +3489,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/thp/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/goodix_firmware.bin \
     vendor/motorola/avr/proprietary/vendor/etc/thp/odm_tsc_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thp/odm_tsc_cfg.ini \
     vendor/motorola/avr/proprietary/vendor/etc/thp/thp_cfg_9916.bin:$(TARGET_COPY_OUT_VENDOR)/etc/thp/thp_cfg_9916.bin \
+    vendor/motorola/avr/proprietary/vendor/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml \
     vendor/motorola/avr/proprietary/vendor/firmware/aw882xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw882xx_acf.bin \
     vendor/motorola/avr/proprietary/vendor/firmware/aw963xx_reg_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw963xx_reg_0.bin \
     vendor/motorola/avr/proprietary/vendor/lib64/camera/arcsoft_dc_calibration_u.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/arcsoft_dc_calibration_u.bin \
