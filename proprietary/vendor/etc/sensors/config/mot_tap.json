@@ -27,7 +27,7 @@
         "data": "70.0"
       },
       "cor_spike_thr":{ "type": "flt", "ver": "0",
-        "data": "8.0"
+        "data": "15.0"
       },
       "flat_up_deg":{ "type": "flt", "ver": "0",
         "data": "10.0"
@@ -48,13 +48,13 @@
         "data": "2.4"
       },
       "sigz_inv_peak_thr":{ "type": "flt", "ver": "0",
-        "data": "-7.0"
+        "data": "-3.0"
       },
       "iang_limit_deg":{ "type": "flt", "ver": "0",
         "data": "25"
       },
       "iang_del_limit_deg":{ "type": "flt", "ver": "0",
-        "data": "18"
+        "data": "15"
       },
       "mag_coefficient":{ "type": "flt", "ver": "0",
         "data": "1.5"

@@ -3415,6 +3415,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_tf_avr_small_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_avr_small_dc0.config \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/als_comp_tf_avr_small_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_avr_small_dc1.config \
+    vendor/motorola/avr/proprietary/vendor/etc/sensors/config/chre_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/chre_dynamic_sensors.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/glsx.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/glsx.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/icm4x6xx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/icm4x6xx_0.json \
     vendor/motorola/avr/proprietary/vendor/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/json.lst \
